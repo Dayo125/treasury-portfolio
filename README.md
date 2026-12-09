@@ -3,8 +3,11 @@
 Hands-on projects in Nigerian money markets, the NOFR benchmark and corporate treasury, built on public data.
 
 ## About me
-Former Market Liquidity Management Officer with years in central banking. CFA charterholder and ACI Dealing Certificate holder. I explain treasury through the Deriquant Treasury Concept series.
+Money market and liquidity specialist with a background in central bank liquidity management: monitoring interbank liquidity, running discount window operations and working with repo market documentation. CFA charterholder and ACI Dealing Certificate holder. I explain treasury through the Deriquant Treasury Concept series.
 
+*All views and analysis here are my own and based only on public information. Nothing here uses non-public information from any current or former employer, and any future employer's data, positions and strategy will stay confidential.*
+
+*Views and analysis here are my own and do not represent the Central Bank of Nigeria. Everything is based on publicly available information.*
 ## Projects
 | Project | What it shows | Status |
 |---|---|---|
@@ -15,4 +18,4 @@ Former Market Liquidity Management Officer with years in central banking. CFA ch
 | NOFR OIS pricing note | How a NOFR overnight index swap would be priced and used | Coming soon |
 
 ## Standards
-All data come from public sources, cited in each project. Companies and loans are hypothetical illustrations, not client work or investment advice.
+All data come from public sources, cited in each project. Companies and loans are hypothetical illustrations, not client work or investment advice. 
