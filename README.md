@@ -7,7 +7,6 @@ Money market and liquidity specialist with a background in central bank liquidit
 
 *All views and analysis here are my own and based only on public information. Nothing here uses non-public information from any current or former employer, and any future employer's data, positions and strategy will stay confidential.*
 
-*Views and analysis here are my own and do not represent the Central Bank of Nigeria. Everything is based on publicly available information.*
 ## Projects
 | Project | What it shows | Status |
 |---|---|---|
